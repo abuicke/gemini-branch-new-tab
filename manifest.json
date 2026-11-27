@@ -5,8 +5,11 @@
   "description": "Opens Gemini's 'Branch in new chat' conversations in a new tab instead of replacing the current tab.",
   "browser_specific_settings": {
     "gecko": {
-      "id": "gemini-branch-new-tab@local",
-      "strict_min_version": "115.0"
+      "id": "gemini-branch-velvet-walrus-8492@personal.local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
   "permissions": [
